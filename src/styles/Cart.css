@@ -1,0 +1,65 @@
+/* Contenedor principal del carrito con padding interno para separación general */
+.cart {
+  padding: 20px;
+}
+
+/* Título del carrito, centrado, grande, en negrita y con margen inferior */
+.cart__title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+/* Contenedor que organiza el listado de películas y el resumen en columnas con espacio entre */
+.cart__content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Grid de películas en el carrito, permite que bajen de línea si no caben y deja espacio entre ellas */
+.cart__movies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Contenedor del resumen de compra con fondo semi-transparente, efecto blur, padding y bordes redondeados */
+.cart__summary {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 200px;
+  color: #000000;
+}
+
+/* Título del resumen de compra, tamaño mediano y con margen inferior */
+.cart__summaryTitle {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Botón de pago con fondo verde, texto blanco, sin borde, padding, bordes redondeados y cursor de clic */
+.cart__payButton {
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Cambio de color de fondo cuando el botón de pago se pasa el cursor encima (hover) */
+.cart__payButton:hover {
+  background-color: #45a049;
+}
+
+/* Mensaje de carrito vacío, centrado y con texto gris claro */
+.cart__empty {
+  text-align: center;
+  color: #ccc;
+}

@@ -1,0 +1,9 @@
+/* Grid de tarjetas de películas, usa grid responsive con columnas automáticas y mínimo de 200px, fondo oscuro y bordes redondeados */
+.movieGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px; /* Espacio entre tarjetas */
+  padding: 20px; /* Padding interno */
+  background-color: #280303; /* Fondo rojo oscuro */
+  border-radius: 8px; /* Bordes redondeados */
+}

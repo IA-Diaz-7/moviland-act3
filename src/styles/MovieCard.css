@@ -1,0 +1,54 @@
+/* Contenedor de la tarjeta de película con ancho fijo, fondo gris claro y bordes redondeados */
+.movieCard {
+  width: 200px;
+  background-color: #f2f2f2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Imagen de la película, ocupa todo el ancho, altura fija y recorte para cubrir */
+.movieCard__image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Contenedor de la información de la película con padding interno */
+.movieCard__info {
+  padding: 10px;
+}
+
+/* Título de la película, negrita y con margen inferior pequeño */
+.movieCard__title {
+  color: #050101;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+/* Director de la película, texto gris y tamaño pequeño */
+.movieCard__director {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Precio de la película, texto en negrita con margen vertical */
+.movieCard__price {
+  color: #a97911;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* Botón de compra con fondo verde, texto blanco, sin borde, padding y bordes redondeados */
+.movieCard__buyButton {
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Cambio de color de fondo del botón cuando se pasa el cursor encima (hover) */
+.movieCard__buyButton:hover {
+  background-color: #45a049;
+}

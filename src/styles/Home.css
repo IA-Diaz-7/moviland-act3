@@ -1,0 +1,16 @@
+/* Home.css – Estilos de la página principal */
+
+.home {
+  background-color: #121212; /* Fondo general oscuro */
+  min-height: 100vh; /* Altura mínima pantalla completa */
+  padding: 40px 20px; /* Padding superior e inferior amplio */
+  color: #fff; /* Texto en blanco */
+}
+
+/* Título del catálogo, centrado, grande y en negrita */
+.home__title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}

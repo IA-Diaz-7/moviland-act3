@@ -1,0 +1,42 @@
+/* Contenedor principal de categorías con padding, fondo oscuro y altura mínima de pantalla completa */
+.category {
+  padding: 20px;
+  background-color: #121212; /* Fondo general oscuro */
+  min-height: 100vh;
+}
+
+/* Sección individual de cada categoría con margen inferior, fondo semi-transparente y efecto glass */
+.category__section {
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente */
+  border-radius: 10px;
+  padding: 10px;
+  backdrop-filter: blur(10px); /* Efecto glass */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+
+/* Título de la sección de categoría, texto blanco, capitalizado, tamaño mediano y negrita */
+.category__sectionTitle {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  color: #fff;
+}
+
+/* Grid de películas dentro de cada categoría, scroll horizontal si excede y separación entre items */
+.category__grid {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+/* Título general de la página de categorías, centrado, grande, en negrita y color blanco */
+.category__title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #fff;
+}

@@ -1,0 +1,56 @@
+/* Barra de navegación con layout flex, espacio entre elementos, alineados al centro, fondo oscuro y texto dorado */
+.navbar {
+  color: #d7961c;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+
+  padding: 10px 40px;
+}
+
+/* Evita que cambie a morado por estado de link/visited */
+.navbar__logo:link,
+.navbar__logo:visited {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+/* Logo de la navbar, tamaño grande y negrita */
+.navbar__logo {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+/* Menú de navegación como lista horizontal sin viñetas y con espacio entre links */
+.navbar__menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+}
+
+/* Estilo base de los enlaces de la navbar, texto blanco sin subrayado */
+.navbar__link {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Subrayado al pasar el cursor sobre el enlace (hover) */
+.navbar__link:hover {
+  text-decoration: underline;
+}
+
+.nav__link {
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #fff;
+  opacity: 0.85;
+}
+
+.nav__link.active {
+  /* clase que pone NavLink cuando está activo */
+  opacity: 1;
+  border-bottom: 2px solid #ffc107;
+}
